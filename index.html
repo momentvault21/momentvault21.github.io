@@ -1,56 +1,16 @@
-<!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Moment Vault Uploader - Privacy Policy &amp; Terms of Service</title>
-<style>
-body{font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:760px;margin:40px auto;padding:0 20px;color:#1d1d1f}
-h1{font-size:28px}h2{margin-top:36px;border-top:1px solid #ddd;padding-top:24px}small{color:#666}
-</style></head><body>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><title>Moment Vault Uploader</title></head><body><header><a class="brand" href="index.html">Moment Vault Uploader</a><nav><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav></header>
 <h1>Moment Vault Uploader</h1>
-<p>Moment Vault Uploader is a private, single-user tool run by the owner of the <b>Moment Vault</b>
-(momentvault21) YouTube channel and TikTok account. It uploads short video clips that the owner has
-edited and personally approved to the owner's own accounts, using the official YouTube Data API and
-TikTok Content Posting API. It is not offered to the public and has no other users.</p>
-<p><small>Last updated: 27 November 2026 · Contact: <a href="mailto:momentvault27@gmail.com">momentvault27@gmail.com</a></small></p>
-
-<h2 id="privacy">Privacy Policy</h2>
-<h3>What data the tool accesses</h3>
-<ul>
-<li><b>YouTube (Google):</b> through the scopes <code>youtube.upload</code> and <code>youtube.readonly</code>, the tool
-uploads videos to the owner's channel and reads the channel's name/ID to confirm it is connected to the right channel.</li>
-<li><b>TikTok:</b> through <code>user.info.basic</code>, <code>video.upload</code> and <code>video.publish</code>, the tool reads the
-account's basic profile (display name, open ID) and uploads videos to the owner's account.</li>
-<li><b>Google Drive:</b> the tool reads clips the owner placed in the tool's own Drive folders.</li>
-</ul>
-<h3>How the data is used</h3>
-<p>Only to upload the owner's approved clips with their title, description and tags, and to keep a
-local log of what was posted (video ID, URL, time) so nothing is posted twice. The tool does not
-collect, analyse, sell or share data about any other person, viewer or account.</p>
-<h3>Storage and security</h3>
-<p>OAuth tokens and the posting log are stored only on the owner's private server, in files readable
-only by the owner's user account. Nothing is sent to third parties other than the YouTube/TikTok
-APIs themselves.</p>
-<h3>Retention and deletion</h3>
-<p>The posting log is kept while the tool is in use. Tokens can be deleted at any time by removing
-them from the server or by revoking access at
-<a href="https://myaccount.google.com/permissions">Google Account permissions</a> or in the TikTok app
-(Settings → Security → Manage app permissions). Deletion requests: <a href="mailto:momentvault27@gmail.com">momentvault27@gmail.com</a>.</p>
-<h3>Google API Services</h3>
-<p>Use of information received from Google APIs complies with the
-<a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>,
-including the Limited Use requirements. By using YouTube features through this tool you agree to the
-<a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>; see also the
-<a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
-
-<h2 id="terms">Terms of Service</h2>
+<div class="yt"><svg viewBox="0 0 34 24" aria-hidden="true"><rect width="34" height="24" rx="6" fill="#FF0000"/><path d="M13.5 6.8v10.4l9-5.2z" fill="#fff"/></svg>Uses YouTube API Services</div>
+<p>Moment Vault Uploader is a private, single-user tool run by the owner of the <b>Moment Vault</b> YouTube channel
+(<a href="https://www.youtube.com/channel/UC2q0V_YBdKQJo-C4F47etiA">youtube.com/channel/UC2q0V_YBdKQJo-C4F47etiA</a>).
+It uploads short clips that the owner has edited and personally approved to the owner's own channel, using the official
+<b>YouTube Data API v3</b>. It is not offered to the public and has no other users.</p>
+<h2>How it works</h2>
 <ol>
-<li>The tool is for the owner's personal use only, to post to accounts the owner controls.</li>
-<li>Only content the owner is authorized to publish is posted (own recordings, or clips made under a
-creator's official clipping program). Every post credits the original creator and links the source.</li>
-<li>Every clip is reviewed and approved by the owner before it is posted. The tool never posts
-automatically without that approval and never uses browser automation or unofficial APIs.</li>
-<li>The owner remains responsible for complying with the YouTube Terms of Service, the TikTok Terms
-of Service, community guidelines and copyright law.</li>
-<li>The tool is provided as is, without warranty. These terms may be updated; the date above shows
-the latest version.</li>
+<li>Finished clips (with English subtitles, a title and a credit to the original creator) are saved to the owner's Google Drive.</li>
+<li>The owner reviews every clip and moves the approved ones into an <i>Approved</i> folder.</li>
+<li>Up to twice a day the tool uploads one approved clip to the owner's channel with <code>videos.insert</code>, then logs the video ID so it is never uploaded twice.</li>
 </ol>
-</body></html>
+<div class="box">Only content the owner is authorized to publish is uploaded: own recordings, or clips made under a creator's official clipping program. Every upload credits the original creator and links the source.</div>
+<p>Read our <a href="privacy.html"><b>Privacy Policy</b></a> and <a href="terms.html"><b>Terms of Service</b></a>.</p>
+<footer>Moment Vault Uploader uses YouTube API Services. By using it you agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. See also the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.<br><a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a> · Contact: <a href="mailto:momentvault27@gmail.com">momentvault27@gmail.com</a></footer></body></html>
