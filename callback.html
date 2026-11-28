@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="stylesheet" href="style.css"><title>Login complete - Moment Vault Uploader</title></head><body>
+<header><a class="brand" href="index.html">Moment Vault Uploader</a><nav><a href="index.html">Home</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav></header>
+<h1 id="h">Login complete</h1>
+<p id="msg">Copy this full address and give it to the uploader on your server:</p>
+<div class="box"><code id="url" style="word-break:break-all;background:none"></code></div>
+<p><button id="copy" style="font:600 16px system-ui;padding:10px 18px;border-radius:8px;border:0;background:#111;color:#fff">Copy</button></p>
+<p style="color:#666;font-size:14px">This page runs only in your browser. It doesn't send the code anywhere.</p>
+<script>
+const u=location.href, q=new URLSearchParams(location.search);
+document.getElementById('url').textContent=u;
+if(q.get('error')){document.getElementById('h').textContent='Login was not completed';document.getElementById('msg').textContent='Error: '+q.get('error')+' '+(q.get('error_description')||'');}
+document.getElementById('copy').onclick=()=>navigator.clipboard.writeText(u).then(()=>document.getElementById('copy').textContent='Copied');
+</script>
+</body></html>
